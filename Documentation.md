@@ -1,0 +1,23 @@
+## Documentation
+
+* File: `gulp-modules/documentation.js`
+* Task: `yarn run documentation`
+
+### Description
+
+Generates documentation from Natural Docs comments in JavaScript and PHP files.
+
+See [Natural Docs style guide](https://gist.github.com/dotherightthing/e02e2651dd3f2e4bd1f667717b2ce73c).
+
+### Prerequisites
+
+#### NaturalDocs config
+
+* Template: [`Project.txt`](https://github.com/dotherightthing/generator-wpdtrt-plugin-boilerplate/blob/master/generators/app/templates/config/naturaldocs/Project.txt) (`generator-wpdtrt-plugin-boilerplate`)
+* Save to: `./config/naturaldocs/Project.txt`
+* Usage:
+  * Replace `<%= nameFriendly %>` with your human readable project name
+  * Replace `<%= defaultVersion %>` with the project version
+  * Replace `<%= authorName %>` with your name
+
+
