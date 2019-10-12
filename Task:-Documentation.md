@@ -16,6 +16,13 @@ Generates documentation from Natural Docs comments in JavaScript and PHP files.
   * Replace `<%= defaultVersion %>` with the project version
   * Replace `<%= authorName %>` with your name
 
-### 2. NaturalDocs comments
+### 2. Empty `docs` folder
+
+```
+docs
+  .gitkeep
+```
+
+### 3. NaturalDocs comments
 
 See [Natural Docs style guide](https://gist.github.com/dotherightthing/e02e2651dd3f2e4bd1f667717b2ce73c).
