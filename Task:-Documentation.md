@@ -1,5 +1,5 @@
-* File: `gulp-modules/documentation.js`
-* Task: `yarn run documentation`
+* File: `./gulp-modules/documentation.js`
+* Task: `yarn run docs`
 
 ## Description
 
