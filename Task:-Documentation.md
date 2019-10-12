@@ -23,6 +23,15 @@ docs
   .gitkeep
 ```
 
-### 3. NaturalDocs comments
+### 3. `.gitignore` settings
+
+```
+config/naturaldocs/Working Data
+Natural Docs
+docs/*
+!docs/.gitkeep
+```
+
+### 4. NaturalDocs comments
 
 See [Natural Docs style guide](https://gist.github.com/dotherightthing/e02e2651dd3f2e4bd1f667717b2ce73c).
